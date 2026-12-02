@@ -78,6 +78,7 @@ Bug yang ditemukan dan test regresinya: `docs/bug-log.md`.
 - `docs/p4-state-management.md`: state management dan enam kondisi UI
 - `docs/p9-test-refactor.md`, `docs/bug-log.md`
 - `docs/evidence/`: bukti per pertemuan
+- `docs/p13-presentasi.md`: ringkasan presentasi proyek akhir (slide: `.pptx` / `.pdf`)
 
 ## Kriteria keberhasilan
 - Accelerometer dan mikrofon mendeteksi pemicu dan membuka layar insiden
