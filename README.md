@@ -91,5 +91,4 @@ Bug yang ditemukan dan test regresinya: `docs/bug-log.md`.
 
 ## Batasan
 - SMS memerlukan penekanan tombol kirim oleh pengguna
-- Satu kontak darurat
-- Penghapusan yang gagal dikirim ke server dapat muncul kembali saat sinkronisasi
+- Duplikasi nomor
